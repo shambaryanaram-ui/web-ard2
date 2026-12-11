@@ -1,0 +1,39 @@
+
+<!DOCTYPE html>
+<html lang="hy">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ուսանողների կառավարում</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Ուսանողների կառավարում</h1>
+
+        <div class="form">
+
+            <input type="text" id="name"
+                   placeholder="Ուսանողի անունը">
+
+            <input type="text" id="grades"
+                   placeholder="Գնահատականներ՝ 18,19,20">
+
+            <button onclick="addStudent()">
+                Ավելացնել ուսանող
+            </button>
+
+        </div>
+
+        <h2>Ուսանողների ցանկ</h2>
+
+        <div id="studentList"></div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
